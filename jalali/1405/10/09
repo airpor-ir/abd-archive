@@ -30,8 +30,8 @@
       "board_registration": null,
       "board_aircraft": "MD82",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": []
     },
     "QSM1216": {
@@ -64,8 +64,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": []
     },
     "IRM1061": {
@@ -98,8 +98,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": []
     },
     "IRC860": {
@@ -132,8 +132,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:23+03:30",
@@ -189,8 +189,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": [
         {
           "at": "2026-12-30T22:38:42+03:30",
@@ -257,8 +257,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:23+03:30",
@@ -354,8 +354,8 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:23+03:30",
@@ -438,8 +438,8 @@
       "board_registration": null,
       "board_aircraft": "MD82",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": []
     },
     "QSM1217": {
@@ -471,8 +471,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": []
     },
     "IRM1060": {
@@ -504,8 +504,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": []
     },
     "AVA7711": {
@@ -521,15 +521,15 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-30T21:30:00",
       "estimated": null,
-      "actual": null,
-      "dispatch_status": null,
-      "remark": {
-        "en": "Check-in Closed",
-        "fa": "پایان پذیرش مسافر"
+      "actual": "2026-12-30T23:30:00",
+      "dispatch_status": {
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+        "fa": "پروازکرد23:30"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -561,6 +561,39 @@
               {
                 "en": null,
                 "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T02:23:41+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-30T23:30:00"
+            ],
+            "dispatch_status": [
+              null,
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد23:30"
               }
             ]
           }
@@ -596,8 +629,8 @@
       "board_registration": null,
       "board_aircraft": "100",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:23+03:30",
@@ -688,8 +721,8 @@
       "board_registration": null,
       "board_aircraft": "EMB145",
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
-      "gone_at": null,
+      "last_seen": "2026-12-30T22:38:42+03:30",
+      "gone_at": "2026-12-31T02:23:41+03:30",
       "history": [
         {
           "at": "2026-12-30T21:39:23+03:30",
@@ -771,19 +804,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-30T23:10:00",
-      "estimated": "2026-12-31T00:10:00",
-      "actual": null,
+      "estimated": null,
+      "actual": "2026-12-31T00:48:00",
       "dispatch_status": {
-        "en": "Delayed",
-        "fa": "تاخیردارد"
+        "en": "Departed",
+        "fa": "پروازکرد"
       },
-      "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
-      },
+      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "تاخیردارد00:10 | پذیرش مسافر"
+        "fa": "پروازکرد00:48"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -846,6 +876,46 @@
             "check_in_text": [
               null,
               "7-8"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T02:23:41+03:30",
+          "changes": {
+            "estimated": [
+              "2026-12-31T00:10:00",
+              null
+            ],
+            "actual": [
+              null,
+              "2026-12-31T00:48:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "Delayed",
+                "fa": "تاخیردارد"
+              },
+              {
+                "en": "Departed",
+                "fa": "پروازکرد"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              null
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تاخیردارد00:10 | پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پروازکرد00:48"
+              }
             ]
           }
         }
