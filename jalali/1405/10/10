@@ -31,7 +31,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:02+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": [
         {
           "at": "2026-12-31T09:12:17+03:30",
@@ -157,7 +157,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T22:38:42+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "CPN6938": {
@@ -188,7 +188,7 @@
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "IRC3736": {
@@ -219,7 +219,7 @@
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "SHI4366": {
@@ -250,7 +250,7 @@
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "PRS5434": {
@@ -281,7 +281,7 @@
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "AVA7710": {
@@ -312,7 +312,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "PRS4437": {
@@ -343,7 +343,7 @@
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T04:32:10+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     }
   },
@@ -378,7 +378,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:02+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": [
         {
           "at": "2026-12-31T10:02:14+03:30",
@@ -533,7 +533,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "CPN6939": {
@@ -566,7 +566,7 @@
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "IRC3737": {
@@ -599,7 +599,7 @@
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "SHI4367": {
@@ -632,7 +632,7 @@
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "PRS4436": {
@@ -665,7 +665,7 @@
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "AVA7711": {
@@ -698,7 +698,7 @@
       "board_aircraft": null,
       "first_seen": "2026-12-31T03:22:32+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     },
     "PRS5435": {
@@ -731,7 +731,7 @@
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T05:22:13+03:30",
       "last_seen": "2026-12-31T13:52:07+03:30",
-      "gone_at": null,
+      "gone_at": "2026-12-31T14:02:06+03:30",
       "history": []
     }
   }
