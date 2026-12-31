@@ -410,10 +410,10 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T17:45:00",
       "estimated": "2026-12-31T17:45:00",
-      "actual": null,
+      "actual": "2026-12-31T18:04:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": {
         "en": "Estimated Landing",
@@ -421,7 +421,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 17:45 | طبق برنامه"
+        "fa": "تخمین نشست 17:45 | نشست18:04"
       },
       "belt": null,
       "board_registration": null,
@@ -484,6 +484,35 @@
               {
                 "en": null,
                 "fa": "تخمین نشست 17:45 | طبق برنامه"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:21:36+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T18:04:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 17:45 | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 17:45 | نشست18:04"
               }
             ]
           }
@@ -1469,17 +1498,17 @@
       "scheduled": "2026-12-31T19:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "5-6",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "CRJ200",
@@ -1497,6 +1526,39 @@
             "gone_at": [
               "2026-12-31T14:02:06+03:30",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T18:21:36+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "5-6"
             ]
           }
         }
