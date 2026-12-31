@@ -12,16 +12,16 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T10:15:00",
-      "estimated": null,
+      "estimated": "2026-12-31T10:50:00",
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 10:50"
       },
       "belt": null,
       "board_registration": null,
@@ -29,7 +29,41 @@
       "first_seen": "2026-12-30T20:45:02+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2026-12-31T09:12:17+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T10:50:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 10:50"
+              }
+            ]
+          }
+        }
+      ]
     },
     "NSM4622": {
       "flight_number": "NSM4622",
