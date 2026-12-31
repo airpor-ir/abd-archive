@@ -381,16 +381,19 @@
       },
       "flight_type": "domestic",
       "scheduled": "2026-12-31T18:30:00",
-      "estimated": null,
+      "estimated": "2026-12-31T18:35:00",
       "actual": null,
       "dispatch_status": {
         "en": "On Time",
         "fa": "طبق برنامه"
       },
-      "remark": null,
+      "remark": {
+        "en": "Estimated Landing",
+        "fa": "تخمین نشست"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "تخمین نشست 18:35 | طبق برنامه"
       },
       "belt": null,
       "board_registration": null,
@@ -409,6 +412,32 @@
             "gone_at": [
               "2026-12-31T14:02:06+03:30",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:51:46+03:30",
+          "changes": {
+            "estimated": [
+              null,
+              "2026-12-31T18:35:00"
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 18:35 | طبق برنامه"
+              }
             ]
           }
         }
@@ -925,17 +954,17 @@
       "scheduled": "2026-12-31T18:45:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "3-4",
       "id_control": null,
       "board_registration": null,
       "board_aircraft": "737",
@@ -953,6 +982,39 @@
             "gone_at": [
               "2026-12-31T14:02:06+03:30",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:51:46+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "3-4"
             ]
           }
         }
