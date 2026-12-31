@@ -303,7 +303,7 @@
       },
       "belt": null,
       "board_registration": null,
-      "board_aircraft": "737",
+      "board_aircraft": "MD82",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -344,6 +344,15 @@
                 "en": null,
                 "fa": "تخمین نشست 17:50 | طبق برنامه"
               }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:52:01+03:30",
+          "changes": {
+            "board_aircraft": [
+              "737",
+              "MD82"
             ]
           }
         }
@@ -1057,20 +1066,20 @@
       "scheduled": "2026-12-31T18:30:00",
       "estimated": null,
       "actual": null,
-      "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+      "dispatch_status": null,
+      "remark": {
+        "en": "Check-in Now",
+        "fa": "پذیرش مسافر"
       },
-      "remark": null,
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "ورود به سالن بازرسی | پذیرش مسافر"
       },
       "gate": null,
-      "check_in_text": null,
+      "check_in_text": "11-12",
       "id_control": null,
       "board_registration": null,
-      "board_aircraft": "737",
+      "board_aircraft": "MD82",
       "first_seen": "2026-12-31T02:23:41+03:30",
       "last_seen": null,
       "gone_at": null,
@@ -1157,6 +1166,43 @@
               null
             ]
           }
+        },
+        {
+          "at": "2026-12-31T17:52:01+03:30",
+          "changes": {
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              null
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پذیرش مسافر"
+              }
+            ],
+            "check_in_text": [
+              null,
+              "11-12"
+            ],
+            "board_aircraft": [
+              "737",
+              "MD82"
+            ]
+          }
         }
       ]
     },
@@ -1176,12 +1222,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Check-in Closed",
+        "fa": "پایان پذیرش مسافر"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "3-4",
@@ -1235,6 +1281,31 @@
             "check_in_text": [
               null,
               "3-4"
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T17:52:01+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Check-in Closed",
+                "fa": "پایان پذیرش مسافر"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              }
             ]
           }
         }
