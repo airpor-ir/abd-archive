@@ -155,18 +155,18 @@
       "flight_type": "domestic",
       "scheduled": "2026-12-31T16:00:00",
       "estimated": "2026-12-31T16:05:00",
-      "actual": null,
+      "actual": "2026-12-31T16:15:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
       "remark": {
-        "en": "Estimated Landing",
-        "fa": "تخمین نشست"
+        "en": "Baggage Claim",
+        "fa": "دریافت بار"
       },
       "board_status": {
         "en": null,
-        "fa": "تخمین نشست 16:05 | طبق برنامه"
+        "fa": "تخمین نشست 16:05 | نشست16:15 | دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -206,6 +206,45 @@
             "gone_at": [
               "2026-12-31T14:02:06+03:30",
               null
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:31:39+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2026-12-31T16:15:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              {
+                "en": "Estimated Landing",
+                "fa": "تخمین نشست"
+              },
+              {
+                "en": "Baggage Claim",
+                "fa": "دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "تخمین نشست 16:05 | طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "تخمین نشست 16:05 | نشست16:15 | دریافت بار"
+              }
             ]
           }
         }
@@ -701,7 +740,7 @@
       },
       "board_status": {
         "en": null,
-        "fa": "پایان پذیرش مسافر"
+        "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -779,6 +818,21 @@
               {
                 "en": null,
                 "fa": "پایان پذیرش مسافر"
+              }
+            ]
+          }
+        },
+        {
+          "at": "2026-12-31T16:31:39+03:30",
+          "changes": {
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پایان پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "ورود به سالن بازرسی | پایان پذیرش مسافر"
               }
             ]
           }
