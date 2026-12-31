@@ -30,7 +30,7 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": [
         {
@@ -156,7 +156,7 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T22:38:42+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -187,7 +187,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -218,7 +218,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -249,7 +249,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -280,7 +280,7 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -311,7 +311,7 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -342,7 +342,7 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T04:32:10+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     }
@@ -377,7 +377,7 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-30T20:45:02+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": [
         {
@@ -532,7 +532,7 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -565,7 +565,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -598,7 +598,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -631,7 +631,7 @@
       "board_registration": null,
       "board_aircraft": "737",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -664,7 +664,7 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T02:23:41+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -697,7 +697,7 @@
       "board_registration": null,
       "board_aircraft": null,
       "first_seen": "2026-12-31T03:22:32+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     },
@@ -730,7 +730,7 @@
       "board_registration": null,
       "board_aircraft": "CRJ200",
       "first_seen": "2026-12-31T05:22:13+03:30",
-      "last_seen": null,
+      "last_seen": "2026-12-31T13:52:07+03:30",
       "gone_at": null,
       "history": []
     }
