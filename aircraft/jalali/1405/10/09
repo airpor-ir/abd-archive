@@ -1,0 +1,116 @@
+{
+  "arrivals": {
+    "QSM1216": {
+      "flight_number": "QSM1216",
+      "registration": "EP-FQU",
+      "type": null,
+      "icao24": "731a35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1061": {
+      "flight_number": "IRM1061",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7115e9",
+      "tracked_from": "2026-12-30T14:54:00+03:30",
+      "tracked_to": "2026-12-30T17:23:51+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC860": {
+      "flight_number": "IRC860",
+      "registration": "EP-ATE",
+      "type": null,
+      "icao24": "730685",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PRS5434": {
+      "flight_number": "PRS5434",
+      "registration": "EP-PRA",
+      "type": "CRJ2",
+      "icao24": "734241",
+      "tracked_from": "2026-12-30T21:18:36+03:30",
+      "tracked_to": "2026-12-30T21:18:36+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4366": {
+      "flight_number": "SHI4366",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-30T21:44:43+03:30",
+      "tracked_to": "2026-12-30T23:37:52+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  },
+  "departures": {
+    "QSM1217": {
+      "flight_number": "QSM1217",
+      "registration": "EP-FQU",
+      "type": null,
+      "icao24": "731a35",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "IRM1060": {
+      "flight_number": "IRM1060",
+      "registration": "EP-MOI",
+      "type": "RJ1H",
+      "icao24": "7115e9",
+      "tracked_from": "2026-12-30T18:30:13+03:30",
+      "tracked_to": "2026-12-30T18:30:13+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC861": {
+      "flight_number": "IRC861",
+      "registration": "EP-ATE",
+      "type": null,
+      "icao24": "730685",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "PRS5435": {
+      "flight_number": "PRS5435",
+      "registration": "EP-PRA",
+      "type": "CRJ2",
+      "icao24": "734241",
+      "tracked_from": "2026-12-30T22:20:00+03:30",
+      "tracked_to": "2026-12-30T22:20:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4367": {
+      "flight_number": "SHI4367",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2026-12-31T00:48:11+03:30",
+      "tracked_to": "2026-12-31T00:48:11+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    }
+  }
+}
