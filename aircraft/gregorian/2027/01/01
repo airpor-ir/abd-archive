@@ -1,0 +1,39 @@
+{
+  "arrivals": {
+    "QSM1216": {
+      "flight_number": "QSM1216",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7518": {
+      "flight_number": "RAI7518",
+      "registration": "EP-NEB",
+      "type": null,
+      "icao24": "7338a2",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  },
+  "departures": {
+    "QSM1217": {
+      "flight_number": "QSM1217",
+      "registration": "EP-FQJ",
+      "type": null,
+      "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    }
+  }
+}
