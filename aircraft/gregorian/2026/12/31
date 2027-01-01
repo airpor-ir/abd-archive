@@ -10,6 +10,39 @@
       "sources": [
         "board THR"
       ]
+    },
+    "IRC3736": {
+      "flight_number": "IRC3736",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2026-12-31T16:53:49+03:30",
+      "tracked_to": "2026-12-31T18:06:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4366": {
+      "flight_number": "SHI4366",
+      "registration": "EP-FSQ",
+      "type": "B735",
+      "icao24": "731a71",
+      "tracked_from": "2026-12-31T17:38:19+03:30",
+      "tracked_to": "2026-12-31T18:48:13+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "PRS5434": {
+      "flight_number": "PRS5434",
+      "registration": "EP-PRA",
+      "type": "CRJ2",
+      "icao24": "734241",
+      "tracked_from": "2026-12-31T18:46:53+03:30",
+      "tracked_to": "2026-12-31T18:46:53+03:30",
+      "sources": [
+        "flightradar24"
+      ]
     }
   },
   "departures": {
@@ -22,6 +55,28 @@
       "tracked_to": null,
       "sources": [
         "board THR"
+      ]
+    },
+    "IRC3737": {
+      "flight_number": "IRC3737",
+      "registration": "EP-APQ",
+      "type": "B734",
+      "icao24": "730611",
+      "tracked_from": "2026-12-31T19:22:16+03:30",
+      "tracked_to": "2026-12-31T19:22:16+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "SHI4367": {
+      "flight_number": "SHI4367",
+      "registration": "EP-FSQ",
+      "type": "B735",
+      "icao24": "731a71",
+      "tracked_from": "2026-12-31T19:50:19+03:30",
+      "tracked_to": "2026-12-31T19:50:19+03:30",
+      "sources": [
+        "flightradar24"
       ]
     }
   }
