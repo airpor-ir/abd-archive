@@ -286,15 +286,18 @@
       "flight_type": "domestic",
       "scheduled": "2027-01-01T16:00:00",
       "estimated": null,
-      "actual": null,
+      "actual": "2027-01-01T15:58:00",
       "dispatch_status": {
-        "en": "On Time",
-        "fa": "طبق برنامه"
+        "en": "Arrived",
+        "fa": "نشست"
       },
-      "remark": null,
+      "remark": {
+        "en": "Baggage Claim Closed",
+        "fa": "پایان دریافت بار"
+      },
       "board_status": {
         "en": null,
-        "fa": "طبق برنامه"
+        "fa": "نشست15:58 | پایان دریافت بار"
       },
       "belt": null,
       "board_registration": null,
@@ -302,7 +305,44 @@
       "first_seen": "2026-12-31T22:11:34+03:30",
       "last_seen": null,
       "gone_at": null,
-      "history": []
+      "history": [
+        {
+          "at": "2027-01-01T16:41:30+03:30",
+          "changes": {
+            "actual": [
+              null,
+              "2027-01-01T15:58:00"
+            ],
+            "dispatch_status": [
+              {
+                "en": "On Time",
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": "Arrived",
+                "fa": "نشست"
+              }
+            ],
+            "remark": [
+              null,
+              {
+                "en": "Baggage Claim Closed",
+                "fa": "پایان دریافت بار"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "طبق برنامه"
+              },
+              {
+                "en": null,
+                "fa": "نشست15:58 | پایان دریافت بار"
+              }
+            ]
+          }
+        }
+      ]
     },
     "IRC860": {
       "flight_number": "IRC860",
@@ -657,12 +697,12 @@
       "actual": null,
       "dispatch_status": null,
       "remark": {
-        "en": "Check-in Now",
-        "fa": "پذیرش مسافر"
+        "en": "Boarding",
+        "fa": "در حال سوار شدن"
       },
       "board_status": {
         "en": null,
-        "fa": "پذیرش مسافر"
+        "fa": "در حال سوار شدن"
       },
       "gate": null,
       "check_in_text": "7-8",
@@ -703,6 +743,31 @@
             "check_in_text": [
               null,
               "7-8"
+            ]
+          }
+        },
+        {
+          "at": "2027-01-01T16:41:30+03:30",
+          "changes": {
+            "remark": [
+              {
+                "en": "Check-in Now",
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": "Boarding",
+                "fa": "در حال سوار شدن"
+              }
+            ],
+            "board_status": [
+              {
+                "en": null,
+                "fa": "پذیرش مسافر"
+              },
+              {
+                "en": null,
+                "fa": "در حال سوار شدن"
+              }
             ]
           }
         }
