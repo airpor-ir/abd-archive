@@ -1,5 +1,36 @@
 {
   "arrivals": {
+    "ATS6103": {
+      "flight_number": "ATS6103",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس ایر"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T10:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T19:15:39+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "SJT8618": {
       "flight_number": "SJT8618",
       "airline": {
@@ -30,9 +61,73 @@
       "last_seen": null,
       "gone_at": null,
       "history": []
+    },
+    "CPN6938": {
+      "flight_number": "CPN6938",
+      "airline": {
+        "en": "Caspian Airlines",
+        "fa": "کاسپین"
+      },
+      "airport": {
+        "en": "Tehran",
+        "fa": "تهران"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T12:30:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "belt": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T19:15:39+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
     }
   },
   "departures": {
+    "ATS6102": {
+      "flight_number": "ATS6102",
+      "airline": {
+        "en": "Atlas Air",
+        "fa": "اطلس ایر"
+      },
+      "airport": {
+        "en": "Mashhad",
+        "fa": "مشهد"
+      },
+      "flight_type": "domestic",
+      "scheduled": "2027-01-02T11:15:00",
+      "estimated": null,
+      "actual": null,
+      "dispatch_status": {
+        "en": "On Time",
+        "fa": "طبق برنامه"
+      },
+      "remark": null,
+      "board_status": {
+        "en": null,
+        "fa": "طبق برنامه"
+      },
+      "gate": null,
+      "check_in_text": null,
+      "id_control": null,
+      "board_registration": null,
+      "board_aircraft": null,
+      "first_seen": "2027-01-01T19:15:39+03:30",
+      "last_seen": null,
+      "gone_at": null,
+      "history": []
+    },
     "SJT8619": {
       "flight_number": "SJT8619",
       "airline": {
