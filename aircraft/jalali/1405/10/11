@@ -11,6 +11,17 @@
         "board THR"
       ]
     },
+    "QSM1347": {
+      "flight_number": "QSM1347",
+      "registration": "EP-FQJ",
+      "type": "F100",
+      "icao24": "731a2a",
+      "tracked_from": "2027-01-01T11:56:00+03:30",
+      "tracked_to": "2027-01-01T13:09:53+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "RAI7518": {
       "flight_number": "RAI7518",
       "registration": "EP-NEB",
@@ -21,14 +32,69 @@
       "sources": [
         "board THR"
       ]
+    },
+    "IRC860": {
+      "flight_number": "IRC860",
+      "registration": "EP-ATE",
+      "type": null,
+      "icao24": "730685",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "SHI4366": {
+      "flight_number": "SHI4366",
+      "registration": "EP-FST",
+      "type": "B733",
+      "icao24": "731a74",
+      "tracked_from": "2027-01-01T22:45:00+03:30",
+      "tracked_to": "2027-01-01T22:45:00+03:30",
+      "sources": [
+        "flightradar24"
+      ]
     }
   },
   "departures": {
+    "QSM1346": {
+      "flight_number": "QSM1346",
+      "registration": "EP-FQJ",
+      "type": "F100",
+      "icao24": "731a2a",
+      "tracked_from": "2027-01-01T09:32:41+03:30",
+      "tracked_to": "2027-01-01T09:32:41+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
     "QSM1217": {
       "flight_number": "QSM1217",
       "registration": "EP-FQJ",
       "type": null,
       "icao24": "731a2a",
+      "tracked_from": null,
+      "tracked_to": null,
+      "sources": [
+        "board THR"
+      ]
+    },
+    "RAI7545": {
+      "flight_number": "RAI7545",
+      "registration": "EP-NEB",
+      "type": "E145",
+      "icao24": "7338a2",
+      "tracked_from": "2027-01-01T16:49:52+03:30",
+      "tracked_to": "2027-01-01T16:49:52+03:30",
+      "sources": [
+        "flightradar24"
+      ]
+    },
+    "IRC861": {
+      "flight_number": "IRC861",
+      "registration": "EP-ATE",
+      "type": null,
+      "icao24": "730685",
       "tracked_from": null,
       "tracked_to": null,
       "sources": [
